@@ -1,6 +1,6 @@
 ## Commit Message
 
-- feat : 새로운 기능 추가
+- feat : 새로운 기능 생성, 추가, 설정
 - fix : 기존 기능 수정
 - bug : 버그 수정
 - refactor : 코드 리팩토링, 파일 삭제
